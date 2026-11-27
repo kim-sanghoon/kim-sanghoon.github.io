@@ -4,7 +4,7 @@ theme:
   custom_dir: "cinder/"
   analytics:
     gtag: G-8XG3Q1RGE7
-copyright: 2017-2023 Sanghoon Kim
+copyright: 2017–2026 Sanghoon Kim
 nav:
   - Home: index.md
   - My Postings: https://blog.seiker.kr
